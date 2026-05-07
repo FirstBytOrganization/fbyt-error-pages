@@ -107,53 +107,6 @@
       max-width: 480px;
       margin: 0 auto;
     }
-    .cta-row {
-      margin-top: 3rem;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.875rem;
-      padding: 0.875rem 1.5rem;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      transition: border-color 0.2s, transform 0.2s;
-    }
-    .cta-row:hover {
-      border-color: rgba(249, 115, 22, 0.5);
-      transform: translateY(-1px);
-    }
-    .cta-label {
-      font-size: 0.875rem;
-      color: var(--muted);
-      font-weight: 400;
-    }
-    .cta-link {
-      font-size: 0.9375rem;
-      color: var(--text);
-      text-decoration: none;
-      font-weight: 600;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-    .cta-link svg {
-      width: 14px;
-      height: 14px;
-      opacity: 0.5;
-      transition: opacity 0.2s, transform 0.2s;
-    }
-    .cta-link:hover svg {
-      opacity: 1;
-      transform: translateX(2px);
-    }
-    .footer {
-      margin-top: 4rem;
-      font-size: 0.75rem;
-      color: #565350;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      font-weight: 500;
-    }
     @media (max-width: 640px) {
       body { padding: 1.5rem; align-items: flex-start; padding-top: 4rem; }
       .logo { width: 80px; height: 80px; margin-bottom: 2.25rem; }
@@ -161,14 +114,6 @@
       h1 { letter-spacing: -0.03em; margin-bottom: 1.25rem; }
       .lede { font-size: 1rem; }
       .reason { font-size: 0.875rem; }
-      .cta-row {
-        margin-top: 2.25rem;
-        flex-direction: column;
-        gap: 0.5rem;
-        padding: 1rem 1.25rem;
-        width: 100%;
-      }
-      .footer { margin-top: 3rem; }
     }
   </style>
 </head>
@@ -197,18 +142,6 @@
     <p class="reason">
       Due to applicable regulations, we are unable to offer this service in certain jurisdictions at this time.
     </p>
-
-    <div class="cta-row">
-      <span class="cta-label">Believe this is in error?</span>
-      <a class="cta-link" href="mailto:info@fbyt.io">
-        info@fbyt.io
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M5 12h14M13 6l6 6-6 6"/>
-        </svg>
-      </a>
-    </div>
-
-    <div class="footer">FBYT &middot; First Byt</div>
   </main>
 </body>
 </html>
